@@ -22,3 +22,7 @@ date,measure,forecast,previous,source
 2026-11-19,claims,198,200,ff
 2026-11-25,claims,201,203,ff
 2026-11-25,core_pce_mm,0.3,0.3,ff
+2026-12-03,claims,190,189,ff
+2026-12-04,ahe_mm,0.3,0.4,ff
+2026-12-04,nfp,94,165,ff
+2026-12-04,unrate,4.1,4.1,ff
