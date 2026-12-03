@@ -1,6 +1,6 @@
 {
  "_note": "Auto-updated: FOMC and minutes from the Fed's meeting calendar; data releases from FRED; ISM computed (1st / 3rd business day); Chair speeches, testimony and Beige Book from the Fed's calendar; coupon auctions from Treasury once announced. Past events keep their existing labels.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "events": [
   {
    "date": "2025-01-03",
@@ -2488,9 +2488,24 @@
    "label": "NFP (Nov 2026)"
   },
   {
+   "date": "2026-12-07",
+   "type": "auction",
+   "label": "3y auction ($58bn)"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "auction",
+   "label": "10y auction ($39bn, reopening)"
+  },
+  {
    "date": "2026-12-09",
    "type": "fomc",
    "label": "FOMC decision"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "auction",
+   "label": "30y auction ($22bn, reopening)"
   },
   {
    "date": "2026-12-10",
