@@ -26,3 +26,8 @@ date,measure,forecast,previous,source
 2026-12-04,ahe_mm,0.3,0.4,ff
 2026-12-04,nfp,92,165,ff
 2026-12-04,unrate,4.1,4.1,ff
+2026-12-10,claims,192,181,ff
+2026-12-10,core_cpi_mm,0.2,0.3,ff
+2026-12-10,core_cpi_yy,2.9,2.6,ff
+2026-12-10,cpi_mm,-0.1,0.4,ff
+2026-12-10,cpi_yy,3.7,3.7,ff
