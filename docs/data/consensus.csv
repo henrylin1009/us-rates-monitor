@@ -31,3 +31,6 @@ date,measure,forecast,previous,source
 2026-12-10,core_cpi_yy,2.9,2.6,ff
 2026-12-10,cpi_mm,-0.1,0.4,ff
 2026-12-10,cpi_yy,3.7,3.7,ff
+2026-12-15,core_ppi_mm,0.2,0.3,ff
+2026-12-15,ppi_mm,-0.1,0.3,ff
+2026-12-17,claims,195,193,ff
