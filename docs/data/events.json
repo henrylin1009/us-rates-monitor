@@ -1,6 +1,6 @@
 {
  "_note": "Auto-updated: FOMC and minutes from the Fed's meeting calendar; data releases from FRED; ISM computed (1st / 3rd business day); Chair speeches, testimony and Beige Book from the Fed's calendar; coupon auctions from Treasury once announced. Past events keep their existing labels.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
   {
    "date": "2025-01-03",
@@ -2531,6 +2531,16 @@
    "date": "2026-12-18",
    "type": "umich",
    "label": "UMich sentiment (Dec 2026)"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "auction",
+   "label": "20y auction ($13bn, reopening)"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "auction",
+   "label": "5y TIPS auction ($24bn, reopening)"
   },
   {
    "date": "2026-12-23",
