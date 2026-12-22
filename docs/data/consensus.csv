@@ -34,3 +34,5 @@ date,measure,forecast,previous,source
 2026-12-15,core_ppi_mm,0.2,0.3,ff
 2026-12-15,ppi_mm,-0.1,0.3,ff
 2026-12-17,claims,195,193,ff
+2026-12-23,core_pce_mm,0.2,0.3,ff
+2026-12-24,claims,190,181,ff
